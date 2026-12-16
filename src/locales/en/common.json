@@ -5,8 +5,7 @@
     "projects": "Projects",
     "writeups": "Write-ups",
     "blog": "Blog",
-    "contact": "Contact",
-    "opentowork": "Open to Work"
+    "contact": "Contact"
   },
 
  "about": {
@@ -20,9 +19,9 @@
   },
 
   "p2": {
-    "before": "During my ",
-    "highlight": "6-month long-term internship at SOITRON Cyber Security",
-    "after": ", I gained hands-on experience in a professional Security Operations Center (SOC), working with real-world security events, SIEM technologies, alert triage and validation, log analysis, IOC investigation, incident analysis, and security monitoring processes."
+    "before": "I currently work full-time as a ",
+    "highlight": "Security Operations Center Analyst at SOITRON Cyber Security",
+    "after": ", where I monitor, triage and analyze security events from SIEM, EDR/XDR, firewall, WAF and IDS/IPS sources, investigate suspicious network, endpoint, authentication and Active Directory activity, and handle IOC and threat-intelligence checks, false-positive analysis and incident escalation. I joined the team after completing a 6-month SOC internship at the same company."
   },
 
   "p3": {
@@ -43,13 +42,13 @@
       "desc": "Shifted my focus toward cybersecurity through structured training, hands-on laboratories, networking, Linux, security fundamentals, and the Siber Vatan program."
     },
     "soitron": {
-      "title": "SOC Analyst Experience — SOITRON",
-      "desc": "Gained hands-on SOC experience working with SIEM technologies, security monitoring, alert triage, log analysis, IOC investigation, incident validation, MITRE ATT&CK, and escalation processes."
+      "title": "SOC Analyst Internship — SOITRON",
+      "desc": "Completed a 6-month SOC internship working with SIEM technologies, security monitoring, alert triage, log analysis, IOC investigation, incident validation, MITRE ATT&CK, and escalation processes."
     },
     "today": {
       "year": "Today",
-      "title": "Blue Team & Detection Engineering",
-      "desc": "Deepening my expertise in SOC operations, network forensics, malware traffic analysis, threat detection, incident investigation, and detection engineering through hands-on security projects and research."
+      "title": "Full-time SOC Analyst — SOITRON",
+      "desc": "Monitoring and investigating security events from SIEM, EDR/XDR, firewall, WAF and IDS/IPS sources as a full-time SOC Analyst, while deepening my detection engineering and network forensics skills through hands-on projects and research."
     }
   }
 },
@@ -61,27 +60,27 @@
 "blogPreview": {
   "badge": "Research & Articles",
   "title": "Knowledge Shared Through Research",
-  "description": "I regularly publish cybersecurity articles, technical research, Active Directory notes, web security techniques, malware analysis, and practical security guides on my personal blog.",
+  "description": "I regularly publish detection engineering projects, network forensics investigations, SIEM research, Active Directory notes, web security techniques and practical security guides on my personal blog.",
   "button": "Visit My Blog"
 },
 
 "blogPosts": {
   "post1": {
-    "title": "Active Directory Privilege Escalation: From Enumeration to Domain Admin",
-    "category": "Active Directory",
-    "description": "A practical guide covering Active Directory enumeration, privilege escalation techniques, BloodHound analysis, Kerberos attacks, and domain compromise methodologies."
+    "title": "NemesIIS Detection Lab: Wazuh Rules for CVE-2026-142748",
+    "category": "Detection Engineering",
+    "description": "Building an isolated lab around the critical ASP.NET on IIS RCE, shipping IIS and Sysmon telemetry into Wazuh, and writing two layered rules that catch both the exploitation attempt and post-exploitation activity."
   },
 
   "post2": {
-    "title": "OWASP Top 10 Explained with Practical Examples",
-    "category": "Web Security",
-    "description": "An in-depth walkthrough of the OWASP Top 10 vulnerabilities with real-world examples, exploitation techniques, and effective mitigation strategies."
+    "title": "CyberDefenders Detection Engineering Labs: Sigma & YARA Rule Development",
+    "category": "Detection Engineering",
+    "description": "Four hands-on labs covering event-log clearing and process-hollowing detections with Sigma, Chainsaw validation against EVTX data, and multi-variant YARA rules validated against 4,178 files."
   },
 
   "post3": {
-    "title": "Building a Home Lab for Penetration Testing",
-    "category": "Cyber Security",
-    "description": "Learn how to build a personal cybersecurity laboratory using VMware, Kali Linux, Windows Server, Active Directory, vulnerable machines, and CTF platforms."
+    "title": "AgentTesla-Style Malware Traffic Analysis & Suricata Detection Engineering",
+    "category": "Network Forensics",
+    "description": "An end-to-end PCAP investigation of FTP-based data exfiltration, from protocol analysis and Suricata alert validation to custom IDS rules and MITRE ATT&CK mapping."
   }
 },
 
@@ -145,8 +144,7 @@
 
   "cards": {
     "education": "🎓 Education",
-    "training": "🛡 Professional Training",
-    "certifications": "📜 Certifications"
+    "training": "🛡 Professional Training"
   }
 },
 
@@ -166,26 +164,58 @@
     "subtitle": "Cyber Security Specialist Training"
   },
 
-  "ethicalHacker": {
-    "subtitle": "Ethical Hacker"
-  },
-
   "ssb": {
     "title": "Presidency of Defence Industries (SSB)",
     "subtitle": "National Competency Initiative Career & Talent Meetings"
   }
 },
 
+"certificates": {
+  "badge": "Licenses & Certifications",
+  "title": "Certificates & Credentials",
+  "description": "Industry certifications, national training programs and professional development, each linked to its official verification page where one is available.",
+  "verify": "Verify Credential",
+  "viewImage": "View full certificate",
+  "credentialId": "ID",
+  "kinds": {
+    "certification": "Certification",
+    "training": "Training Program",
+    "participation": "Participation"
+  }
+},
+
+"certificatesData": {
+  "ssb": {
+    "title": "Career & Competency Meetings — National Competency Initiative",
+    "issuer": "Presidency of Defence Industries (SSB)"
+  },
+  "siberVatan2025": {
+    "title": "Türkiye Cyber Homeland Program — 2025 Term"
+  },
+  "bilisim": {
+    "title": "Cyber Security Expertise Training (260 Hours)"
+  },
+  "siberVatan2024": {
+    "title": "Cyber Homeland Program — Admission"
+  }
+},
+
 "experience": {
+  "present": "Present",
   "badge": "Professional Experience",
   "title": "My Professional Journey",
   "description": "My experience combines software development, security operations, and hands-on cybersecurity practice, allowing me to build both offensive and defensive security skills."
 },
 
 "experienceData": {
+  "soitronAnalyst": {
+    "position": "Security Operations Center Analyst · Full-time",
+    "description": "Monitoring, triaging and analyzing security events from SIEM, EDR/XDR, firewall, WAF and IDS/IPS systems; investigating suspicious network, endpoint, authentication and Active Directory activity; performing IOC and threat-intelligence checks; assessing incidents within the MITRE ATT&CK framework; and handling false-positive analysis, incident escalation and ticketing processes."
+  },
+
   "soitron": {
-    "position": "Junior SOC Analyst Intern",
-    "description": "Worked within a professional Security Operations Center (SOC), monitoring security events, validating alerts, and responding to incidents using enterprise SIEM solutions."
+    "position": "SOC Analyst Intern",
+    "description": "Worked within a professional Security Operations Center (SOC) for six months, monitoring security events, validating alerts, and supporting incident response using enterprise SIEM solutions."
   },
 
   "hizliimzala": {
@@ -200,7 +230,7 @@
 },
 
 "footer": {
-  "description": "Cyber Security Enthusiast focused on offensive security, defensive security, Active Directory and continuous learning.",
+  "description": "SOC Analyst focused on threat detection, incident investigation, detection engineering and continuous learning.",
 
   "navigation": "Navigation",
   "home": "Home",
@@ -222,7 +252,7 @@
 },
 
 "hero": {
-  "badge": "Open to SOC / Blue Team Opportunities",
+  "badge": "SOC Analyst at SOITRON Cyber Security",
   "position": "SOC ANALYST • BLUE TEAM",
   "description": "Cybersecurity professional focused on Security Operations, threat detection, incident investigation, and network security monitoring. I analyze security events, investigate suspicious network activity, validate alerts, and continuously develop detection capabilities through hands-on SOC labs and security research.",
 
@@ -238,19 +268,30 @@
 },
 
 "photo": {
-  "position": "Junior SOC Analyst",
+  "position": "SOC Analyst",
   "location": "Ankara, Türkiye",
-  "status": "Open to Work"
+  "status": "Currently at SOITRON"
 },
 
 "projects": {
   "badge": "Featured Projects",
   "title": "Security Projects & Development",
   "description": "A selection of personal projects focused on cybersecurity, software development, and automation built to strengthen practical skills.",
-  "liveDemo": "Live Demo"
+  "liveDemo": "Live Demo",
+  "readWriteup": "Read Write-up"
 },
 
 "projectsData": {
+  "nemesiis": {
+    "title": "NemesIIS Detection Lab — Wazuh Rules for CVE-2026-142748",
+    "description": "Detection engineering project for the critical pre-auth RCE in classic ASP.NET on IIS. Built an isolated three-VM lab, shipped IIS access logs and Sysmon process telemetry into Wazuh, and wrote two layered custom rules: one that flags exploitation attempts in the URL and one that catches the IIS worker spawning shells and recon tools. Both rules were validated with safe telemetry replay and mapped to MITRE ATT&CK."
+  },
+
+  "cyberdefenders": {
+    "title": "CyberDefenders Detection Engineering Labs — Sigma & YARA",
+    "description": "Four detection engineering labs covering Windows event-log clearing (T1070.001), lateral-movement telemetry, process hollowing and malware unpacking. Includes Sigma rules validated with Chainsaw against a 333-file EVTX corpus and LockBit / .NET-stealer YARA rules validated against 4,178 files."
+  },
+
   "portfolio": {
     "title": "0xPortfolio",
     "description": "Personal cybersecurity portfolio built with React and Tailwind CSS."

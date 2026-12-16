@@ -5,8 +5,7 @@
     "projects": "Projeler",
     "writeups": "Write-up'lar",
     "blog": "Blog",
-    "contact": "İletişim",
-    "opentowork": "İşe Açığım"
+    "contact": "İletişim"
   },
 
  "about": {
@@ -21,8 +20,8 @@
 
   "p2": {
     "before": "",
-    "highlight": "SOITRON Cyber Security bünyesindeki 6 aylık uzun dönem stajım",
-    "after": " süresince profesyonel bir Güvenlik Operasyon Merkezi (SOC) ortamında gerçek güvenlik olayları üzerinde çalışma fırsatı buldum. SIEM teknolojileri, alarm triage ve doğrulama, log analizi, IOC inceleme, olay analizi ve güvenlik izleme süreçlerinde uygulamalı deneyim kazandım."
+    "highlight": "SOITRON Cyber Security'de tam zamanlı Güvenlik Operasyon Merkezi (SOC) Analisti",
+    "after": " olarak çalışıyorum. SIEM, EDR/XDR, firewall, WAF ve IDS/IPS kaynaklı güvenlik olaylarını izliyor, triage ediyor ve analiz ediyorum; şüpheli network, endpoint, authentication ve Active Directory aktivitelerini araştırıyor, IOC ve threat intelligence kontrolleri, false positive analizi ve incident escalation süreçlerini yürütüyorum. Bu pozisyona, aynı şirkette tamamladığım 6 aylık SOC stajının ardından geçtim."
   },
 
   "p3": {
@@ -43,13 +42,13 @@
       "desc": "Siber Vatan ve çeşitli eğitim programlarıyla birlikte Linux, ağ teknolojileri, güvenlik temelleri ve uygulamalı laboratuvar çalışmalarına odaklanarak siber güvenlik alanına yöneldim."
     },
     "soitron": {
-      "title": "SOC Analyst Deneyimi — SOITRON",
-      "desc": "SIEM teknolojileri, güvenlik izleme, alarm triage, log analizi, IOC inceleme, olay doğrulama, MITRE ATT&CK ve escalation süreçlerinde uygulamalı SOC deneyimi kazandım."
+      "title": "SOC Analist Stajı — SOITRON",
+      "desc": "6 aylık SOC stajım boyunca SIEM teknolojileri, güvenlik izleme, alarm triage, log analizi, IOC inceleme, olay doğrulama, MITRE ATT&CK ve escalation süreçlerinde uygulamalı deneyim kazandım."
     },
     "today": {
       "year": "Bugün",
-      "title": "Blue Team & Detection Engineering",
-      "desc": "SOC operasyonları, network forensics, malware traffic analysis, tehdit tespiti, olay analizi ve detection engineering alanlarında uygulamalı projeler ve teknik araştırmalarla uzmanlığımı derinleştiriyorum."
+      "title": "Tam Zamanlı SOC Analisti — SOITRON",
+      "desc": "Tam zamanlı SOC Analisti olarak SIEM, EDR/XDR, firewall, WAF ve IDS/IPS kaynaklı güvenlik olaylarını izleyip araştırıyor; uygulamalı projeler ve teknik araştırmalarla detection engineering ve network forensics yetkinliklerimi derinleştiriyorum."
     }
   }
 },
@@ -61,27 +60,27 @@
 "blogPreview": {
   "badge": "Araştırmalar & Makaleler",
   "title": "Araştırmalarla Paylaşılan Bilgi",
-  "description": "Kişisel blogumda düzenli olarak siber güvenlik makaleleri, teknik araştırmalar, Active Directory notları, web güvenliği teknikleri, zararlı yazılım analizleri ve uygulamalı güvenlik rehberleri paylaşıyorum.",
+  "description": "Kişisel blogumda düzenli olarak detection engineering projeleri, network forensics incelemeleri, SIEM araştırmaları, Active Directory notları, web güvenliği teknikleri ve uygulamalı güvenlik rehberleri paylaşıyorum.",
   "button": "Blogumu Ziyaret Et"
 },
 
 "blogPosts": {
   "post1": {
-    "title": "Active Directory Yetki Yükseltme: Enumeration'dan Domain Admin'e",
-    "category": "Active Directory",
-    "description": "Active Directory enumeration, yetki yükseltme teknikleri, BloodHound analizi, Kerberos saldırıları ve domain ele geçirme yöntemlerini uygulamalı olarak anlatan kapsamlı rehber."
+    "title": "NemesIIS Tespit Laboratuvarı: CVE-2026-142748 için Wazuh Kuralları",
+    "category": "Detection Engineering",
+    "description": "Kritik ASP.NET/IIS RCE zafiyeti için izole bir lab kurulumu, IIS ve Sysmon telemetrisinin Wazuh'a aktarılması ve hem sömürü denemesini hem de sömürü sonrası aktiviteyi yakalayan iki katmanlı kural yazımı."
   },
 
   "post2": {
-    "title": "OWASP Top 10 Gerçek Hayattan Örneklerle Açıklaması",
-    "category": "Web Güvenliği",
-    "description": "OWASP Top 10 güvenlik açıklarını gerçek senaryolar, istismar teknikleri ve korunma yöntemleriyle ayrıntılı olarak inceleyen rehber."
+    "title": "CyberDefenders Detection Engineering Labları: Sigma ve YARA Kural Geliştirme",
+    "category": "Detection Engineering",
+    "description": "Event log temizleme ve process hollowing tespitleri için Sigma kuralları, EVTX verisi üzerinde Chainsaw doğrulaması ve 4.178 dosya üzerinde doğrulanmış çok varyantlı YARA kurallarını kapsayan dört uygulamalı lab."
   },
 
   "post3": {
-    "title": "Penetrasyon Testi İçin Profesyonel Bir Home Lab Kurulumu",
-    "category": "Siber Güvenlik",
-    "description": "VMware, Kali Linux, Windows Server, Active Directory, zafiyetli makineler ve CTF platformlarını kullanarak profesyonel bir siber güvenlik laboratuvarı oluşturmayı öğrenin."
+    "title": "AgentTesla Tarzı Zararlı Yazılım Trafik Analizi ve Suricata ile Tespit Mühendisliği",
+    "category": "Network Forensics",
+    "description": "FTP tabanlı veri sızdırmanın uçtan uca PCAP incelemesi: protokol analizi, Suricata alarm doğrulaması, özel IDS kuralları ve MITRE ATT&CK eşleştirmesi."
   }
 },
 
@@ -145,8 +144,7 @@
 
   "cards": {
     "education": "🎓 Eğitim",
-    "training": "🛡 Profesyonel Eğitimler",
-    "certifications": "📜 Sertifikalar"
+    "training": "🛡 Profesyonel Eğitimler"
   }
 },
 
@@ -166,26 +164,58 @@
     "subtitle": "Siber Güvenlik Uzmanlık Eğitimi"
   },
 
-  "ethicalHacker": {
-    "subtitle": "Etik Hacker"
-  },
-
   "ssb": {
     "title": "Savunma Sanayii Başkanlığı (SSB)",
     "subtitle": "Milli Yetkinlik Hamlesi Kariyer ve Yetenek Buluşmaları"
   }
 },
 
+"certificates": {
+  "badge": "Lisanslar & Sertifikalar",
+  "title": "Sertifikalar ve Belgeler",
+  "description": "Sektör sertifikaları, ulusal eğitim programları ve mesleki gelişim belgelerim; doğrulama sayfası olanlar resmi doğrulama bağlantısıyla birlikte.",
+  "verify": "Belgeyi Doğrula",
+  "viewImage": "Sertifikanın tamamını görüntüle",
+  "credentialId": "No",
+  "kinds": {
+    "certification": "Sertifika",
+    "training": "Eğitim Programı",
+    "participation": "Katılım Belgesi"
+  }
+},
+
+"certificatesData": {
+  "ssb": {
+    "title": "Savunma Sanayii Akademi — Milli Yetkinlik Hamlesi Kariyer ve Yetkinlik Buluşmaları",
+    "issuer": "Savunma Sanayii Başkanlığı (SSB)"
+  },
+  "siberVatan2025": {
+    "title": "Türkiye Siber Vatan Programı 2025 Dönemi"
+  },
+  "bilisim": {
+    "title": "Siber Güvenlik Uzmanlığı Eğitimi (260 Saat)"
+  },
+  "siberVatan2024": {
+    "title": "Siber Vatan Programı — Kabul"
+  }
+},
+
 "experience": {
+  "present": "Günümüz",
   "badge": "Profesyonel Deneyim",
   "title": "Profesyonel Yolculuğum",
   "description": "Deneyimlerim yazılım geliştirme, güvenlik operasyonları ve uygulamalı siber güvenlik çalışmalarını bir araya getirerek hem ofansif hem de defansif güvenlik alanlarında kendimi geliştirmemi sağladı."
 },
 
 "experienceData": {
+  "soitronAnalyst": {
+    "position": "Güvenlik Operasyon Merkezi (SOC) Analisti · Tam zamanlı",
+    "description": "SIEM, EDR/XDR, firewall, WAF ve IDS/IPS sistemlerinden gelen güvenlik olaylarının izlenmesi, triage edilmesi ve analiz edilmesi; şüpheli network, endpoint, authentication ve Active Directory aktivitelerinin araştırılması; IOC ve threat intelligence kontrollerinin gerçekleştirilmesi; olayların MITRE ATT&CK kapsamında değerlendirilmesi; false positive analizi, incident escalation ve ticket süreçlerinin yürütülmesi."
+  },
+
   "soitron": {
-    "position": "Junior SOC Analisti Stajyeri",
-    "description": "Kurumsal bir Güvenlik Operasyon Merkezi (SOC) ortamında güvenlik olaylarını izledim, alarmları doğruladım ve kurumsal SIEM çözümlerini kullanarak olay müdahale süreçlerinde görev aldım."
+    "position": "SOC Analisti Stajyeri",
+    "description": "Kurumsal bir Güvenlik Operasyon Merkezi (SOC) ortamında altı ay boyunca güvenlik olaylarını izledim, alarmları doğruladım ve kurumsal SIEM çözümlerini kullanarak olay müdahale süreçlerinde görev aldım."
   },
 
   "hizliimzala": {
@@ -200,7 +230,7 @@
 },
 
 "footer": {
-  "description": "Ofansif güvenlik, defansif güvenlik, Active Directory ve sürekli öğrenmeye odaklanan bir siber güvenlik meraklısı.",
+  "description": "Tehdit tespiti, olay analizi, detection engineering ve sürekli öğrenmeye odaklanan bir SOC analisti.",
 
   "navigation": "Navigasyon",
   "home": "Ana Sayfa",
@@ -222,7 +252,7 @@
 },
 
 "hero": {
-  "badge": "SOC / Blue Team Fırsatlarına Açığım",
+  "badge": "SOITRON Cyber Security'de SOC Analisti",
   "position": "SOC ANALİSTİ • BLUE TEAM",
   "description": "Güvenlik operasyonları, tehdit tespiti, olay inceleme ve ağ güvenliği izleme alanlarına odaklanan bir siber güvenlik profesyoneliyim. Güvenlik olaylarını analiz ediyor, şüpheli ağ aktivitelerini inceliyor, alarmları doğruluyor ve uygulamalı SOC laboratuvarları ile güvenlik araştırmaları üzerinden tespit yeteneklerimi sürekli geliştiriyorum.",
 
@@ -238,19 +268,30 @@
 },
 
 "photo": {
-  "position": "Junior SOC Analisti",
+  "position": "SOC Analisti",
   "location": "Ankara, Türkiye",
-  "status": "İşe Açığım"
+  "status": "Şu an SOITRON'da"
 },
 
 "projects": {
   "badge": "Öne Çıkan Projeler",
   "title": "Siber Güvenlik Projeleri ve Yazılım Geliştirme",
   "description": "Siber güvenlik, yazılım geliştirme ve otomasyon alanlarında uygulamalı deneyim kazanmak amacıyla geliştirdiğim kişisel projelerden seçilmiş çalışmalar.",
-  "liveDemo": "Canlı Demo"
+  "liveDemo": "Canlı Demo",
+  "readWriteup": "Yazıyı Oku"
 },
 
 "projectsData": {
+  "nemesiis": {
+    "title": "NemesIIS Tespit Laboratuvarı — CVE-2026-142748 için Wazuh Kuralları",
+    "description": "Klasik ASP.NET/IIS üzerindeki kritik, kimlik doğrulamasız RCE zafiyeti için bir detection engineering projesi. Üç sanal makineden oluşan izole bir lab kuruldu, IIS erişim logları ve Sysmon süreç telemetrisi Wazuh'a aktarıldı ve iki katmanlı özel kural yazıldı: biri URL'deki sömürü denemelerini, diğeri IIS worker sürecinin komut yorumlayıcıları ve keşif araçlarını başlatmasını yakalıyor. İki kural da zararsız telemetri tekrarıyla doğrulandı ve MITRE ATT&CK ile eşleştirildi."
+  },
+
+  "cyberdefenders": {
+    "title": "CyberDefenders Detection Engineering Labları — Sigma ve YARA",
+    "description": "Windows event log temizleme (T1070.001), lateral movement telemetrisi, process hollowing ve zararlı yazılım unpacking konularını kapsayan dört detection engineering labı. 333 EVTX dosyası üzerinde Chainsaw ile doğrulanan Sigma kuralları ve 4.178 dosya üzerinde doğrulanan LockBit / .NET stealer YARA kuralları içeriyor."
+  },
+
   "portfolio": {
     "title": "0xPortfolio",
     "description": "React ve Tailwind CSS kullanılarak geliştirilen kişisel siber güvenlik portföyü."

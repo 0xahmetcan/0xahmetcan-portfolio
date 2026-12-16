@@ -1,4 +1,4 @@
-import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
+import { FaGithub, FaExternalLinkAlt, FaBookOpen } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
 
 function ProjectCard({
@@ -6,6 +6,7 @@ function ProjectCard({
   description,
   technologies,
   github,
+  writeup,
   demo,
 }) {
   const { t } = useTranslation();
@@ -43,6 +44,18 @@ function ProjectCard({
           >
             <FaGithub />
             GitHub
+          </a>
+        )}
+
+        {writeup && (
+          <a
+            href={writeup}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-xl border border-slate-700 px-5 py-3 text-slate-300 transition hover:border-sky-500 hover:text-sky-400"
+          >
+            <FaBookOpen />
+            {t("projects.readWriteup")}
           </a>
         )}
 

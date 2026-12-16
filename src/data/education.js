@@ -20,26 +20,8 @@ const education = (t) => [
     year: "2024 – 2025",
   },
 
-  {
-    type: "Certification",
-    title: "Cisco Networking Academy",
-    subtitle: t("educationData.ethicalHacker.subtitle"),
-    year: "2025",
-  },
 
-  {
-    type: "Certification",
-    title: "Cisco Networking Academy",
-    subtitle: "CyberOps Associate",
-    year: "2025",
-  },
 
-  {
-    type: "Certification",
-    title: "Cisco Networking Academy",
-    subtitle: "CCNA: Introduction to Networks",
-    year: "2025",
-  },
 
   {
     type: "Training",

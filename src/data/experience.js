@@ -1,6 +1,28 @@
 const experience = (t) => [
   {
-    year: "2025",
+    year: `2026 — ${t("experience.present")}`,
+    company: "SOITRON Cyber Security",
+    position: t("experienceData.soitronAnalyst.position"),
+    description: t("experienceData.soitronAnalyst.description"),
+
+    technologies: [
+      "IBM QRadar",
+      "Splunk ES",
+      "Microsoft Sentinel",
+      "Elastic SIEM",
+      "Microsoft Defender XDR",
+      "Trend Micro Vision One",
+      "Palo Alto",
+      "FortiGate",
+      "F5 ASM",
+      "MISP",
+      "KQL / SPL",
+      "MITRE ATT&CK"
+    ]
+  },
+
+  {
+    year: "2025 — 2026",
     company: "SOITRON Cyber Security",
     position: t("experienceData.soitron.position"),
     description: t("experienceData.soitron.description"),

@@ -1,6 +1,8 @@
 import { useTranslation } from "react-i18next";
 import education from "../data/education";
 import EducationCard from "./EducationCard";
+import CertificateCard from "./CertificateCard";
+import certifications from "../data/certifications";
 
 function Education() {
 
@@ -18,9 +20,7 @@ function Education() {
       item.type === "Training Program"
   );
 
-  const certifications = items.filter(
-    (item) => item.type === "Certification"
-  );
+  const certificateList = certifications(t);
 
   return (
     <section
@@ -47,7 +47,7 @@ function Education() {
 
         </div>
 
-        <div className="grid gap-8 lg:grid-cols-3">
+        <div className="grid gap-8 lg:grid-cols-2">
 
           {/* Education */}
 
@@ -105,35 +105,41 @@ function Education() {
 
           </EducationCard>
 
-          {/* Certifications */}
 
-          <EducationCard title={t("education.cards.certifications")}>
+        </div>
 
-            <div className="space-y-6">
+        {/* Certificates */}
 
-              {certifications.map((item) => (
+        <div className="mt-24">
 
-                <div key={item.subtitle}>
+          <div className="mb-12 text-center">
 
-                  <h4 className="font-semibold text-white">
-                    ✓ {item.subtitle}
-                  </h4>
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-sky-400">
+              {t("certificates.badge")}
+            </p>
 
-                  <p className="text-slate-400">
-                    {item.title}
-                  </p>
+            <h3 className="mt-4 text-4xl font-bold text-white">
+              {t("certificates.title")}
+            </h3>
 
-                  <p className="mt-1 text-sm text-sky-400">
-                    {item.year}
-                  </p>
+            <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-slate-400">
+              {t("certificates.description")}
+            </p>
 
-                </div>
+          </div>
 
-              ))}
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
 
-            </div>
+            {certificateList.map((item) => (
 
-          </EducationCard>
+              <CertificateCard
+                key={item.image}
+                {...item}
+              />
+
+            ))}
+
+          </div>
 
         </div>
 

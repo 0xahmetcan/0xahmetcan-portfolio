@@ -83,16 +83,6 @@ function Navbar() {
 
           </div>
 
-          {/* Status */}
-
-          <div className="hidden items-center gap-2 rounded-full border border-green-500/20 bg-green-500/10 px-4 py-2 text-sm text-green-400 lg:flex">
-
-            <span className="h-2 w-2 animate-pulse rounded-full bg-green-400"></span>
-
-            {t("navbar.opentowork")}
-
-          </div>
-
         </div>
 
       </nav>
